@@ -364,8 +364,8 @@ sidebars:
           url: /2026_mEMM_Cv4.html
         - title: "Cvičenie 5"
           url: /2026_mEMM_Cv5.html
-        #- title: "Cvičenie 6"
-        #  url: /2025_mEMM_Cv6.html
+        - title: "Cvičenie 6"
+          url: /2026_mEMM_Cv6.html
 
   domace_ulohy_memm:
     - title: Domáce úlohy mEMM
@@ -378,8 +378,8 @@ sidebars:
           url: /2026_mEMM_DU3.html
         - title: "DÚ 4"
           url: /2026_mEMM_DU4.html
-        #- title: "DÚ 5"
-        #  url: /2025_mEMM_DU5.html
+        - title: "DÚ 5"
+          url: /2026_mEMM_DU5.html
 
        # - title: "DÚ 2"
        #   url: /mEMM_DU2/
